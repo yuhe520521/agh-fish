@@ -1,0 +1,72 @@
+{
+  "name": "@yuhe520521/fish",
+  "version": "1.2.2",
+  "description": "Raise a fish that grows up from an append-only event stream.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "keywords": [
+    "agh-plugin",
+    "agent",
+    "pet",
+    "growth"
+  ],
+  "author": "ssamurias",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "dependencies": {},
+  "peerDependencies": {},
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:agh-fish/main",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "Fish",
+          "summary": "Raise a fish that grows from an append-only event stream",
+          "locales": {
+            "zh-CN": {
+              "displayName": "大肥鱼",
+              "summary": "养一条会自己长大的鱼",
+              "description": "使用 agh package add agh-fish 安装。"
+            }
+          },
+          "description": "Install with agh package add agh-fish."
+        }
+      }
+    ],
+    "metadata": {
+      "displayName": "Fish",
+      "summary": "Raise a fish that grows from an append-only event stream",
+      "description": "An append-only event stream records every encounter. Five read-only tools let the agent check the stage, recall what happened, read the people she knows, her stances and her diary.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "大肥鱼",
+          "summary": "养一条会自己长大的鱼",
+          "description": "只追加的事件流记下她的每一次经历。五个只读工具用来查看阶段、翻回忆、读她认识的人、她的立场与日记。"
+        }
+      }
+    },
+    "provides": [
+      "tool"
+    ]
+  },
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  }
+}
